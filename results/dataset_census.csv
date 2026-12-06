@@ -1,0 +1,14 @@
+dataset,cells,features,classes,has_split
+baron,8569,2000,13,False
+common_class,27499,1089,19,False
+lung,57020,1089,25,False
+muraro,2122,2000,9,False
+oesophagus,87947,1089,18,False
+pancreas,14767,1936,15,True
+prototype,90579,752,10,False
+segerstolpe,2127,2000,11,False
+spleen,94129,1089,28,False
+tabula_muris,54865,1089,55,True
+tcell,24007,1089,7,False
+wang,457,2000,7,False
+xin,1492,2000,4,False

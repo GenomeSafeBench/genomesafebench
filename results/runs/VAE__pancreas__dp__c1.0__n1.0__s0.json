@@ -1,0 +1,20 @@
+{
+  "tag": "VAE__pancreas__dp__c1.0__n1.0__s0",
+  "model": "VAE",
+  "dataset": "pancreas",
+  "privacy": "dp",
+  "clip": 1.0,
+  "noise": 1.0,
+  "seed": 0,
+  "epochs": 100,
+  "n_features": 1936,
+  "n_classes": 15,
+  "n_train": 5135,
+  "n_test": 865,
+  "status": "failed",
+  "error": "AcceleratorError: CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorr",
+  "epsilon": NaN,
+  "train_sec": 0.79,
+  "peak_mem_mb": 21.1,
+  "traceback": "Traceback (most recent call last):\n  File \"genomesafe/train.py\", line 50, in train\n    _train_simple(M.VAE(d), X, \"vae\", privacy, clip, noise, epochs,\n  File \"genomesafe/train.py\", line 130, in _train_simple\n    rec_l = F.binary_cross_entropy(recon, x, reduction=\"none\").sum(1)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.AcceleratorError: CUDA error: device-side assert triggered\nSearch for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\n\n"
+}

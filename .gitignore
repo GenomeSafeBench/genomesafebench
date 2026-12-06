@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+analysis/output/
+figures/
+logs/
+singlecell_genomap/
+.DS_Store
